@@ -1,0 +1,556 @@
+{
+ "key": "1456736f",
+ "stars": 0,
+ "contributions": 238,
+ "repos": 37,
+ "followers": 5,
+ "languages": [
+  [
+   "Jupyter Notebook",
+   808455
+  ],
+  [
+   "HTML",
+   478968
+  ],
+  [
+   "Dart",
+   405252
+  ],
+  [
+   "Rust",
+   311089
+  ],
+  [
+   "Python",
+   303140
+  ],
+  [
+   "Java",
+   217487
+  ],
+  [
+   "CMake",
+   209213
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 0,
+    "day": 15,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 16,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 17,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 18,
+    "today": false
+   },
+   {
+    "c": 6,
+    "day": 19,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 20,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 21,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 22,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 23,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 24,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 25,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 26,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 27,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 28,
+    "today": true
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 29,
+    "today": false
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 0,
+  "longest": 4
+ },
+ "pins": [
+  {
+   "name": "DiddyUnity",
+   "url": "https://github.com/susenayw/DiddyUnity",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "ShaderLab",
+   "topics": []
+  },
+  {
+   "name": "PDFile",
+   "url": "https://github.com/susenayw/PDFile",
+   "text": "App that turns any images format to PDF",
+   "fork": false,
+   "stars": 0,
+   "language": "Dart",
+   "topics": []
+  },
+  {
+   "name": "OpenTabletDriver",
+   "url": "https://github.com/susenayw/OpenTabletDriver",
+   "text": "Open source, cross-platform, user-mode tablet driver",
+   "fork": true,
+   "stars": 0,
+   "language": "C#",
+   "topics": []
+  },
+  {
+   "name": "ReelsTT",
+   "url": "https://github.com/susenayw/ReelsTT",
+   "text": "Native Windows video player for local folders and a scrolling feed. Python, Qt and libmpv.",
+   "fork": false,
+   "stars": 0,
+   "language": "CMake",
+   "topics": []
+  },
+  {
+   "name": "RigMap",
+   "url": "https://github.com/susenayw/RigMap",
+   "text": "Lightweight Windows 11 Task Manager & System Spec Inspector in pure Rust with WinUI 3 Fluent styling & Mica backdrop",
+   "fork": false,
+   "stars": 0,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "SmartFit",
+   "url": "https://github.com/susenayw/SmartFit",
+   "text": "WebApp kesehatan cerdas berbasis AI & Fullstack dengan fitur konversi aktivitas fisik harian menggunakan logika MET dan rekomendasi nutrisi terpersonalisasi 7 hari.",
+   "fork": false,
+   "stars": 0,
+   "language": "Jupyter Notebook",
+   "topics": [
+    "ai-health-coach",
+    "data-science",
+    "fitness-tracker",
+    "healthy-lifestyle",
+    "machine-learning",
+    "nutrition-recommendation",
+    "python",
+    "react-tailwind-css",
+    "responsive-web-app",
+    "met-logicgymbro"
+   ]
+  }
+ ],
+ "all": [
+  {
+   "name": "speaker-invariant-noise-robust-ser",
+   "url": "https://github.com/susenayw/speaker-invariant-noise-robust-ser",
+   "text": "Pengenalan Emosi Suara yang Invarian terhadap Pembicara dan Tahan Kebisingan Menggunakan Time-Frequency Attention dan Adversarial Learning (UAS Deep Learning)",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": [
+    "adversarial-learning",
+    "crema-d",
+    "deep-learning",
+    "gradient-reversal-layer",
+    "noise-robust",
+    "pytorch",
+    "ravdess",
+    "speech-emotion-recognition",
+    "time-frequency-attention"
+   ]
+  },
+  {
+   "name": "Amplifi",
+   "url": "https://github.com/susenayw/Amplifi",
+   "text": "Offline-first Windows image upscaler with local NCNN/Vulkan processing, selectable models, and batch workflows.",
+   "fork": false,
+   "stars": 0,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "upscayl",
+   "url": "https://github.com/susenayw/upscayl",
+   "text": "🆙 Upscayl - #1 Free and Open Source AI Image Upscaler for Linux, MacOS and Windows.",
+   "fork": true,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "SoundTune",
+   "url": "https://github.com/susenayw/SoundTune",
+   "text": "A compact Windows audio control built with Rust",
+   "fork": false,
+   "stars": 0,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "OpenTabletDriver",
+   "url": "https://github.com/susenayw/OpenTabletDriver",
+   "text": "Open source, cross-platform, user-mode tablet driver",
+   "fork": true,
+   "stars": 0,
+   "language": "C#",
+   "topics": []
+  },
+  {
+   "name": "ReelsTT",
+   "url": "https://github.com/susenayw/ReelsTT",
+   "text": "Native Windows video player for local folders and a scrolling feed. Python, Qt and libmpv.",
+   "fork": false,
+   "stars": 0,
+   "language": "CMake",
+   "topics": []
+  },
+  {
+   "name": "susenayw",
+   "url": "https://github.com/susenayw/susenayw",
+   "text": "SUWS — undergraduate student, developer, and explorer of AI, agentic coding, and reverse engineering.",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "RigMap",
+   "url": "https://github.com/susenayw/RigMap",
+   "text": "Lightweight Windows 11 Task Manager & System Spec Inspector in pure Rust with WinUI 3 Fluent styling & Mica backdrop",
+   "fork": false,
+   "stars": 0,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "Sonkah",
+   "url": "https://github.com/susenayw/Sonkah",
+   "text": "Turn based game",
+   "fork": false,
+   "stars": 0,
+   "language": "CSS",
+   "topics": []
+  },
+  {
+   "name": "CLI-Tool",
+   "url": "https://github.com/susenayw/CLI-Tool",
+   "text": "A modular Python CLI tool for fetching live weather data and executing quick file/text processing utilities directly from the terminal.",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": [
+    "cli",
+    "cli-tool"
+   ]
+  },
+  {
+   "name": "PKL",
+   "url": "https://github.com/susenayw/PKL",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "Font-Tester",
+   "url": "https://github.com/susenayw/Font-Tester",
+   "text": "Font Tester is a lightweight, clean, and fully desktop-portable font proofing utility built with Electron. It provides a real-time word processing workspace where you can dynamically load local font files or entire type family folders, organize them automatically by subdirectories, and test their scaling and styling configurations on the fly.",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "Bike-Sharing-Dataset-Graphic",
+   "url": "https://github.com/susenayw/Bike-Sharing-Dataset-Graphic",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "SmartFit",
+   "url": "https://github.com/susenayw/SmartFit",
+   "text": "WebApp kesehatan cerdas berbasis AI & Fullstack dengan fitur konversi aktivitas fisik harian menggunakan logika MET dan rekomendasi nutrisi terpersonalisasi 7 hari.",
+   "fork": false,
+   "stars": 0,
+   "language": "Jupyter Notebook",
+   "topics": [
+    "ai-health-coach",
+    "data-science",
+    "fitness-tracker",
+    "healthy-lifestyle",
+    "machine-learning",
+    "nutrition-recommendation",
+    "python",
+    "react-tailwind-css",
+    "responsive-web-app",
+    "met-logicgymbro"
+   ]
+  },
+  {
+   "name": "upscale-ngawi",
+   "url": "https://github.com/susenayw/upscale-ngawi",
+   "text": "upscaler",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "PDFile",
+   "url": "https://github.com/susenayw/PDFile",
+   "text": "App that turns any images format to PDF",
+   "fork": false,
+   "stars": 0,
+   "language": "Dart",
+   "topics": []
+  },
+  {
+   "name": "QuizGaje666",
+   "url": "https://github.com/susenayw/QuizGaje666",
+   "text": "Tugas Besar Mata Kuliah Cloud Computing (CC)",
+   "fork": false,
+   "stars": 0,
+   "language": "PHP",
+   "topics": []
+  },
+  {
+   "name": "susena-anime-verse-main",
+   "url": "https://github.com/susenayw/susena-anime-verse-main",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Dart",
+   "topics": []
+  },
+  {
+   "name": "anime-verse",
+   "url": "https://github.com/susenayw/anime-verse",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "DiddyUnity",
+   "url": "https://github.com/susenayw/DiddyUnity",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "ShaderLab",
+   "topics": []
+  },
+  {
+   "name": "DIddy-s-Lair",
+   "url": "https://github.com/susenayw/DIddy-s-Lair",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "Quiz-666",
+   "url": "https://github.com/susenayw/Quiz-666",
+   "text": "UTS Lab PemMob 2",
+   "fork": false,
+   "stars": 0,
+   "language": "Dart",
+   "topics": []
+  },
+  {
+   "name": "LabPemMob2",
+   "url": "https://github.com/susenayw/LabPemMob2",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "LabPemMob",
+   "url": "https://github.com/susenayw/LabPemMob",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "FitLife",
+   "url": "https://github.com/susenayw/FitLife",
+   "text": "Tugas PemMob",
+   "fork": false,
+   "stars": 0,
+   "language": "Dart",
+   "topics": []
+  },
+  {
+   "name": "UASPBO_VoidThreat_KapalAngkasa",
+   "url": "https://github.com/susenayw/UASPBO_VoidThreat_KapalAngkasa",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "UAS-PBO_Void-Threat_Kapal-Angkasa",
+   "url": "https://github.com/susenayw/UAS-PBO_Void-Threat_Kapal-Angkasa",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "UTS-Lab-PBO",
+   "url": "https://github.com/susenayw/UTS-Lab-PBO",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "UAS_Lab_BasDat",
+   "url": "https://github.com/susenayw/UAS_Lab_BasDat",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "PHP",
+   "topics": []
+  },
+  {
+   "name": "AmbatuGYM",
+   "url": "https://github.com/susenayw/AmbatuGYM",
+   "text": "Fitness Website",
+   "fork": true,
+   "stars": 0,
+   "language": "PHP",
+   "topics": []
+  },
+  {
+   "name": "PW2_Tugas2_109",
+   "url": "https://github.com/susenayw/PW2_Tugas2_109",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "CSS",
+   "topics": []
+  },
+  {
+   "name": "PW2_Tugas1_109",
+   "url": "https://github.com/susenayw/PW2_Tugas1_109",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "CSS",
+   "topics": []
+  },
+  {
+   "name": "Tugas3_AP2",
+   "url": "https://github.com/susenayw/Tugas3_AP2",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "Tugas2_AP2",
+   "url": "https://github.com/susenayw/Tugas2_AP2",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "UTS_AP2_109",
+   "url": "https://github.com/susenayw/UTS_AP2_109",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "AP2_Tugas1",
+   "url": "https://github.com/susenayw/AP2_Tugas1",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "AP2_Operator",
+   "url": "https://github.com/susenayw/AP2_Operator",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  }
+ ]
+}

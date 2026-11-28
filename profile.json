@@ -1,0 +1,219 @@
+{
+  "version": 1,
+  "login": "susenayw",
+  "seed": "#DA416E",
+  "seedFromAvatar": false,
+  "scheme": "vibrant",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "about",
+    "stack",
+    "projects",
+    "stats",
+    "wave",
+    "buttons"
+  ],
+  "hidden": [
+    "socials",
+    "streak"
+  ],
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "SUWS",
+    "subtitle": "Project Manager \u00b7 Developer \u00b7 Undergraduate student",
+    "typing": false,
+    "avatarShape": "cookie12",
+    "chips": [
+      {
+        "icon": "psychology",
+        "label": "AI"
+      },
+      {
+        "icon": "terminal",
+        "label": "Agentic Coding"
+      },
+      {
+        "icon": "monitoring",
+        "label": "Reverse Engineering"
+      }
+    ]
+  },
+  "about": {
+    "title": "A little about me",
+    "items": [
+      {
+        "icon": "work",
+        "label": "PM \u2014 scoping, priorities & shipping clean releases"
+      },
+      {
+        "icon": "desktop_windows",
+        "label": "Builds desktop, mobile & web tools (VS Code, Codex, AGY)"
+      },
+      {
+        "icon": "psychology",
+        "label": "AI & agentic coding \u2014 task scoping & verification"
+      },
+      {
+        "icon": "monitoring",
+        "label": "Reverse engineering, hardware stats & video playback"
+      }
+    ]
+  },
+  "stack": {
+    "title": "My toolbox",
+    "groups": [
+      {
+        "title": "Editors & AI",
+        "items": [
+          {
+            "icon": "brand:vscode",
+            "label": "VS Code"
+          },
+          {
+            "icon": "brand:codex",
+            "label": "Codex"
+          },
+          {
+            "icon": "brand:agy",
+            "label": "AGY"
+          }
+        ]
+      },
+      {
+        "title": "Languages",
+        "items": [
+          {
+            "icon": "brand:rust",
+            "label": "Rust"
+          },
+          {
+            "icon": "brand:python",
+            "label": "Python"
+          },
+          {
+            "icon": "brand:javascript",
+            "label": "JavaScript"
+          },
+          {
+            "icon": "brand:dart",
+            "label": "Dart"
+          },
+          {
+            "icon": "brand:html5",
+            "label": "HTML5"
+          },
+          {
+            "icon": "brand:css",
+            "label": "CSS"
+          }
+        ]
+      },
+      {
+        "title": "Frameworks & Tools",
+        "items": [
+          {
+            "icon": "brand:flutter",
+            "label": "Flutter"
+          },
+          {
+            "icon": "brand:electron",
+            "label": "Electron"
+          },
+          {
+            "icon": "widgets",
+            "label": "egui / eframe"
+          },
+          {
+            "icon": "brand:git",
+            "label": "Git"
+          },
+          {
+            "icon": "brand:github",
+            "label": "GitHub"
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "manual",
+    "repos": [
+      "ReelsTT",
+      "RigMap",
+      "PDFile",
+      "CLI-Tool",
+      "DiddyUnity",
+      "Font-Tester"
+    ],
+    "overrides": {
+      "ReelsTT": {
+        "text": "Native Windows video player turning local folders into a scrolling feed with libmpv.",
+        "icon": "music_note"
+      },
+      "RigMap": {
+        "text": "Windows system monitoring and hardware inspection with live charts and process controls.",
+        "icon": "monitoring"
+      },
+      "PDFile": {
+        "text": "Turns images into PDF documents on Android with local processing.",
+        "icon": "book_2"
+      },
+      "CLI-Tool": {
+        "text": "DevPulse \u2014 desktop and terminal utilities for weather, text analysis, and files.",
+        "icon": "terminal"
+      },
+      "DiddyUnity": {
+        "text": "3D exploration and parkour game with interactive objects made with a team in Unity.",
+        "icon": "sports_esports"
+      },
+      "Font-Tester": {
+        "text": "Previews local fonts and watches font folders for changes in real time.",
+        "icon": "palette"
+      }
+    },
+    "empty": "No description yet.",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "GitHub activity",
+    "stars": "Stars earned",
+    "contributions": "Contributions this year",
+    "repos": "Public repos",
+    "followers": "Followers",
+    "calendar": "Last 21 days",
+    "weekdays": "SMTWTFS",
+    "languages": "Languages across my repositories",
+    "showLanguages": true
+  },
+  "streak": {
+    "title": "Streak",
+    "current": "Current streak",
+    "longest": "Longest this year",
+    "days": "days"
+  },
+  "socials": {
+    "items": [],
+    "variant": "chip",
+    "fill": "tonal",
+    "card": true
+  },
+  "buttons": {
+    "card": true,
+    "items": [
+      {
+        "icon": "brand:github",
+        "label": "GitHub Profile",
+        "url": "https://github.com/susenayw",
+        "style": "filled"
+      },
+      {
+        "icon": "book_2",
+        "label": "All repositories",
+        "url": "https://github.com/susenayw?tab=repositories",
+        "style": "tonal"
+      }
+    ]
+  }
+}
