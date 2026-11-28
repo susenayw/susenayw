@@ -1,5 +1,5 @@
 {
- "key": "1456736f",
+ "key": "82fdf054",
  "stars": 0,
  "contributions": 238,
  "repos": 37,
@@ -7,11 +7,7 @@
  "languages": [
   [
    "Jupyter Notebook",
-   808455
-  ],
-  [
-   "HTML",
-   478968
+   430090
   ],
   [
    "Dart",
@@ -19,22 +15,63 @@
   ],
   [
    "Rust",
-   311089
+   244537
+  ],
+  [
+   "HTML",
+   234028
   ],
   [
    "Python",
-   303140
-  ],
-  [
-   "Java",
-   217487
+   218134
   ],
   [
    "CMake",
    209213
+  ],
+  [
+   "JavaScript",
+   126736
   ]
  ],
  "days": [
+  [
+   {
+    "c": 0,
+    "day": 8,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 9,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 10,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 11,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 12,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 13,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 14,
+    "today": false
+   }
+  ],
   [
    {
     "c": 0,
@@ -108,19 +145,6 @@
     "day": 28,
     "today": true
    }
-  ],
-  [
-   {
-    "c": 0,
-    "day": 29,
-    "today": false
-   },
-   null,
-   null,
-   null,
-   null,
-   null,
-   null
   ]
  ],
  "streak": {
