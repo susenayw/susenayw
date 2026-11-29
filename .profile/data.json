@@ -1,7 +1,7 @@
 {
- "key": "82fdf054",
+ "key": "bbb54fad",
  "stars": 0,
- "contributions": 238,
+ "contributions": 239,
  "repos": 37,
  "followers": 5,
  "languages": [
@@ -35,43 +35,6 @@
   ]
  ],
  "days": [
-  [
-   {
-    "c": 0,
-    "day": 8,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 9,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 10,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 11,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 12,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 13,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 14,
-    "today": false
-   }
-  ],
   [
    {
     "c": 0,
@@ -143,81 +106,28 @@
    {
     "c": 0,
     "day": 28,
-    "today": true
+    "today": false
    }
+  ],
+  [
+   {
+    "c": 1,
+    "day": 29,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 1,
   "longest": 4
  },
- "pins": [
-  {
-   "name": "DiddyUnity",
-   "url": "https://github.com/susenayw/DiddyUnity",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "ShaderLab",
-   "topics": []
-  },
-  {
-   "name": "PDFile",
-   "url": "https://github.com/susenayw/PDFile",
-   "text": "App that turns any images format to PDF",
-   "fork": false,
-   "stars": 0,
-   "language": "Dart",
-   "topics": []
-  },
-  {
-   "name": "OpenTabletDriver",
-   "url": "https://github.com/susenayw/OpenTabletDriver",
-   "text": "Open source, cross-platform, user-mode tablet driver",
-   "fork": true,
-   "stars": 0,
-   "language": "C#",
-   "topics": []
-  },
-  {
-   "name": "ReelsTT",
-   "url": "https://github.com/susenayw/ReelsTT",
-   "text": "Native Windows video player for local folders and a scrolling feed. Python, Qt and libmpv.",
-   "fork": false,
-   "stars": 0,
-   "language": "CMake",
-   "topics": []
-  },
-  {
-   "name": "RigMap",
-   "url": "https://github.com/susenayw/RigMap",
-   "text": "Lightweight Windows 11 Task Manager & System Spec Inspector in pure Rust with WinUI 3 Fluent styling & Mica backdrop",
-   "fork": false,
-   "stars": 0,
-   "language": "Rust",
-   "topics": []
-  },
-  {
-   "name": "SmartFit",
-   "url": "https://github.com/susenayw/SmartFit",
-   "text": "WebApp kesehatan cerdas berbasis AI & Fullstack dengan fitur konversi aktivitas fisik harian menggunakan logika MET dan rekomendasi nutrisi terpersonalisasi 7 hari.",
-   "fork": false,
-   "stars": 0,
-   "language": "Jupyter Notebook",
-   "topics": [
-    "ai-health-coach",
-    "data-science",
-    "fitness-tracker",
-    "healthy-lifestyle",
-    "machine-learning",
-    "nutrition-recommendation",
-    "python",
-    "react-tailwind-css",
-    "responsive-web-app",
-    "met-logicgymbro"
-   ]
-  }
- ],
+ "pins": [],
  "all": [
   {
    "name": "speaker-invariant-noise-robust-ser",

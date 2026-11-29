@@ -1,30 +1,30 @@
 {
   "version": 1,
   "login": "susenayw",
-  "seed": "#DA416E",
+  "seed": "#202020",
   "seedFromAvatar": false,
-  "scheme": "vibrant",
+  "scheme": "monochrome",
   "motion": true,
   "iconFill": true,
   "order": [
     "hero",
+    "socials",
     "about",
     "stack",
-    "projects",
     "stats",
-    "wave",
-    "buttons"
+    "wave"
   ],
   "hidden": [
-    "socials",
-    "streak"
+    "projects",
+    "streak",
+    "buttons"
   ],
   "hero": {
     "greeting": "Hi, I'm",
     "name": "SUWS",
-    "subtitle": "Project Manager \u00b7 Developer \u00b7 Undergraduate student",
+    "subtitle": "Product & Systems Engineer",
     "typing": false,
-    "avatarShape": "cookie12",
+    "avatarShape": "squircle",
     "chips": [
       {
         "icon": "psychology",
@@ -41,23 +41,19 @@
     ]
   },
   "about": {
-    "title": "A little about me",
+    "title": "What I focus on",
     "items": [
       {
         "icon": "work",
-        "label": "PM \u2014 scoping, priorities & shipping clean releases"
+        "label": "Scoping requirements, priorities & clear paths to release"
       },
       {
-        "icon": "desktop_windows",
-        "label": "Builds desktop, mobile & web tools (VS Code, Codex, AGY)"
+        "icon": "palette",
+        "label": "Desktop & mobile UX \u2014 typography, shortcuts & clean layouts"
       },
       {
-        "icon": "psychology",
-        "label": "AI & agentic coding \u2014 task scoping & verification"
-      },
-      {
-        "icon": "monitoring",
-        "label": "Reverse engineering, hardware stats & video playback"
+        "icon": "bolt",
+        "label": "Systems & performance \u2014 memory, GPU & hardware decoding"
       }
     ]
   },
@@ -95,18 +91,6 @@
           {
             "icon": "brand:javascript",
             "label": "JavaScript"
-          },
-          {
-            "icon": "brand:dart",
-            "label": "Dart"
-          },
-          {
-            "icon": "brand:html5",
-            "label": "HTML5"
-          },
-          {
-            "icon": "brand:css",
-            "label": "CSS"
           }
         ]
       },
@@ -126,12 +110,16 @@
             "label": "egui / eframe"
           },
           {
-            "icon": "brand:git",
-            "label": "Git"
+            "icon": "brand:tauri",
+            "label": "Tauri"
           },
           {
-            "icon": "brand:github",
-            "label": "GitHub"
+            "icon": "bolt",
+            "label": "GPUI"
+          },
+          {
+            "icon": "brand:git",
+            "label": "Git"
           }
         ]
       }
@@ -149,27 +137,27 @@
     ],
     "overrides": {
       "ReelsTT": {
-        "text": "Native Windows video player turning local folders into a scrolling feed with libmpv.",
+        "text": "Local-folder video feed player for Windows with libmpv.",
         "icon": "music_note"
       },
       "RigMap": {
-        "text": "Windows system monitoring and hardware inspection with live charts and process controls.",
+        "text": "Windows system monitor & hardware inspector with live charts.",
         "icon": "monitoring"
       },
       "PDFile": {
-        "text": "Turns images into PDF documents on Android with local processing.",
+        "text": "Local Android utility that turns images into PDFs.",
         "icon": "book_2"
       },
       "CLI-Tool": {
-        "text": "DevPulse \u2014 desktop and terminal utilities for weather, text analysis, and files.",
+        "text": "DevPulse \u2014 desktop & CLI tools for weather, text, and files.",
         "icon": "terminal"
       },
       "DiddyUnity": {
-        "text": "3D exploration and parkour game with interactive objects made with a team in Unity.",
+        "text": "Team-built 3D exploration & parkour game in Unity.",
         "icon": "sports_esports"
       },
       "Font-Tester": {
-        "text": "Previews local fonts and watches font folders for changes in real time.",
+        "text": "Local font proofer that watches font folders in real time.",
         "icon": "palette"
       }
     },
@@ -185,7 +173,7 @@
     "calendar": "Last 21 days",
     "weekdays": "SMTWTFS",
     "languages": "Languages across my repositories",
-    "showLanguages": true
+    "showLanguages": false
   },
   "streak": {
     "title": "Streak",
@@ -194,26 +182,35 @@
     "days": "days"
   },
   "socials": {
-    "items": [],
+    "items": [
+      {
+        "icon": "brand:email",
+        "url": "mailto:anesus666@gmail.com"
+      },
+      {
+        "icon": "brand:discord",
+        "url": "https://discord.com/users/691693077383086093"
+      },
+      {
+        "icon": "brand:x",
+        "url": "https://x.com/Suwsyw"
+      },
+      {
+        "icon": "brand:spotify",
+        "url": "https://open.spotify.com/user/yt1s3bdvz1by5jw5ye71qyyl8?si=5ef6e52103c54fbd"
+      },
+      {
+        "icon": "brand:steam",
+        "url": "https://steamcommunity.com/id/Anesus/"
+      }
+    ],
     "variant": "chip",
     "fill": "tonal",
+    "shape": "squircle",
     "card": true
   },
   "buttons": {
     "card": true,
-    "items": [
-      {
-        "icon": "brand:github",
-        "label": "GitHub Profile",
-        "url": "https://github.com/susenayw",
-        "style": "filled"
-      },
-      {
-        "icon": "book_2",
-        "label": "All repositories",
-        "url": "https://github.com/susenayw?tab=repositories",
-        "style": "tonal"
-      }
-    ]
+    "items": []
   }
 }

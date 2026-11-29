@@ -34,7 +34,7 @@ jobs:
           git clone --quiet https://github.com/metawka/expressive-profile.git "$RUNNER_TEMP/ep"
           cd "$RUNNER_TEMP/ep"
           git checkout --quiet "$EP_REF"
-          git apply "$GITHUB_WORKSPACE/.github/expressive-profile/celestis-palette.patch"
+          git apply "$GITHUB_WORKSPACE/.github/expressive-profile/custom.patch"
           npm ci --silent
           npm run assets --silent
           npm run renderer --silent
@@ -43,6 +43,9 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node "$RUNNER_TEMP/ep/action/render.mjs"
+
+      - name: Post-process README
+        run: sh .github/expressive-profile/postprocess.sh
 
       - name: Commit
         run: |

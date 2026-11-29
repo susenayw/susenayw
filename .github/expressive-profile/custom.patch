@@ -1,0 +1,441 @@
+diff --git a/src/cli/render.ts b/src/cli/render.ts
+index c10d7a5..faa74c1 100644
+--- a/src/cli/render.ts
++++ b/src/cli/render.ts
+@@ -94,7 +94,7 @@ async function fetchData(login: string): Promise<Data> {
+ 
+ async function avatar(login: string) {
+   try {
+-    const r = await fetch(`https://github.com/${login}.png?size=320`);
++    const r = await fetch(`https://github.com/${login}.png?size=320&t=${Date.now()}`);
+     if (!r.ok) return null;
+     const type = r.headers.get("content-type") || "image/png";
+     return `data:${type};base64,${Buffer.from(await r.arrayBuffer()).toString("base64")}`;
+diff --git a/src/render/blocks.ts b/src/render/blocks.ts
+index 7527dbb..7ea4ec7 100644
+--- a/src/render/blocks.ts
++++ b/src/render/blocks.ts
+@@ -48,7 +48,7 @@ interface Ctx {
+ }
+ 
+ function sectionTitle(x: number, y: number, label: string, ic: string, { p, i }: Ctx, delay = 0) {
+-  const tile = `<path class="pop" style="animation-delay:${delay.toFixed(2)}s" d="${shape("cookie", x + 20, y + 20, 20)}" fill="${p.primaryContainer}"/>`;
++  const tile = `<path class="pop" style="animation-delay:${delay.toFixed(2)}s" d="${shape("squircle", x + 20, y + 20, 19)}" fill="${p.primaryContainer}"/>`;
+   const glyph = pop(icon(i, ic, x + 9, y + 9, 22, p.onPrimaryContainer), delay + 0.05);
+   return tile + glyph + txt(x + 54, y + 28, fit(label, 24, W - x - 82, 600), 24, p.onSurface, { weight: 600, cls: "up", delay });
+ }
+@@ -57,23 +57,64 @@ function sectionTitle(x: number, y: number, label: string, ic: string, { p, i }:
+ export function hero(ctx: Ctx, avatar: string | null) {
+   const { c, p, i } = ctx;
+   const h = 300;
+-  const b = [`<clipPath id="card"><rect width="${W}" height="${h}" rx="32"/></clipPath>`];
++  const isMono = c.scheme === "monochrome" || c.seed.toUpperCase() === "#202020";
++  const isDark = p.surfaceContainer.toLowerCase() === "#262629" || p.surfaceContainer.toLowerCase() === "#18181b";
++  const c1 = isMono ? (isDark ? "#F4F4F5" : "#202020") : "#DA416E";
++  const c2 = isMono ? (isDark ? "#A1A1AA" : "#686868") : "#86184D";
++  const c3 = isMono ? (isDark ? "#D4D4D8" : "#4A4A50") : (isDark ? "#90EDEA" : "#2A8E87");
++  const c4 = isMono ? (isDark ? "#71717A" : "#A1A1A1") : "#2A8E87";
++  const dotCol = isMono ? (isDark ? "#D4D4D8" : "#202020") : (isDark ? "#D4D4D8" : "#202020");
++  const b = [
++    `<defs>` +
++      `<clipPath id="card"><rect width="${W}" height="${h}" rx="32"/></clipPath>` +
++      `<radialGradient id="ng1" cx="86%" cy="18%" r="52%"><stop offset="0%" stop-color="${c1}" stop-opacity="${isMono ? (isDark ? ".10" : ".08") : (isDark ? ".30" : ".14")}"/><stop offset="55%" stop-color="${c2}" stop-opacity="${isMono ? ".04" : (isDark ? ".09" : ".05")}"/><stop offset="100%" stop-color="${c1}" stop-opacity="0"/></radialGradient>` +
++      `<radialGradient id="ng2" cx="76%" cy="88%" r="46%"><stop offset="0%" stop-color="${c3}" stop-opacity="${isMono ? (isDark ? ".07" : ".06") : (isDark ? ".22" : ".14")}"/><stop offset="58%" stop-color="${c4}" stop-opacity="${isMono ? ".02" : (isDark ? ".06" : ".05")}"/><stop offset="100%" stop-color="${c4}" stop-opacity="0"/></radialGradient>` +
++      `<radialGradient id="ava-aura" cx="50%" cy="50%" r="52%"><stop offset="0%" stop-color="${c1}" stop-opacity="${isMono ? (isDark ? ".14" : ".08") : (isDark ? ".28" : ".14")}"/><stop offset="65%" stop-color="${c3}" stop-opacity="${isMono ? ".05" : (isDark ? ".14" : ".07")}"/><stop offset="100%" stop-color="${c1}" stop-opacity="0"/></radialGradient>` +
++      `<linearGradient id="ava-ring" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="${c1}"/><stop offset="52%" stop-color="${c2}"/><stop offset="100%" stop-color="${c3}"/></linearGradient>` +
++      `<pattern id="dots" x="8" y="6" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="1.25" fill="${dotCol}" opacity="${isDark ? ".26" : ".18"}"/></pattern>` +
++      `<radialGradient id="dot-fade" cx="84%" cy="48%" r="44%"><stop offset="0%" stop-color="#fff" stop-opacity="1"/><stop offset="55%" stop-color="#fff" stop-opacity=".55"/><stop offset="100%" stop-color="#fff" stop-opacity="0"/></radialGradient>` +
++      `<mask id="dot-mask"><rect width="${W}" height="${h}" fill="url(#dot-fade)"/></mask>` +
++      `</defs>`,
++  ];
+   b.push(`<rect width="${W}" height="${h}" rx="32" fill="${p.surfaceContainer}"/>`);
+   b.push('<g clip-path="url(#card)">');
+-  b.push(`<path class="spin" d="${shape("flower", 780, 30, 150)}" fill="${p.primaryContainer}"/>`);
+-  b.push(`<path class="bob" d="${shape("clover", 690, 292, 62)}" fill="${p.tertiaryContainer}"/>`);
+-  b.push(`<path class="spin-r" d="${shape("sunny", 812, 236, 34)}" fill="${p.secondaryContainer}"/>`);
++  // Soft ambient glow + fading micro dot-matrix grid on the right
++  b.push(`<rect width="${W}" height="${h}" fill="url(#ng1)"/>`);
++  b.push(`<rect width="${W}" height="${h}" fill="url(#ng2)"/>`);
++  b.push(`<rect width="${W}" height="${h}" fill="url(#dots)" mask="url(#dot-mask)"/>`);
++  // Subtle grid-aligned accent dots on far right
++  const accents: [number, number, string, number][] = [
++    [688, 62, c1, 0],
++    [736, 110, c3, 1.1],
++    [784, 78, c1, 2.2],
++    [752, 206, c3, 0.6],
++    [800, 174, c1, 1.7],
++  ];
++  accents.forEach(([dx, dy, col, del]) => {
++    const pulse = c.motion
++      ? `<animate attributeName="opacity" values=".30;.90;.30" dur="4.2s" begin="${del}s" repeatCount="indefinite"/>`
++      : "";
++    b.push(`<circle cx="${dx}" cy="${dy}" r="2" fill="${col}" opacity=".70">${pulse}</circle>`);
++  });
+   b.push("</g>");
+   const cx = 150;
+   const cy = 150;
+   const frame = c.hero.avatarShape;
+-  b.push(`<path class="spin" d="${shape("sunny", cx, cy, 112)}" fill="${p.primary}" opacity=".9"/>`);
+-  b.push(`<clipPath id="ava"><path d="${shape(frame, cx, cy, 98)}"/></clipPath>`);
+-  b.push(`<path d="${shape(frame, cx, cy, 102)}" fill="${p.surfaceContainer}"/>`);
++  const isSquircle = frame === "squircle";
++  if (isSquircle) {
++    b.push(`<circle cx="${cx}" cy="${cy}" r="118" fill="url(#ava-aura)"/>`);
++    b.push(`<clipPath id="ava"><path d="${shape("squircle", cx, cy, 92)}"/></clipPath>`);
++    b.push(`<path d="${shape("squircle", cx, cy, 96)}" fill="${p.surfaceContainer}" stroke="url(#ava-ring)" stroke-width="3.5"/>`);
++  } else {
++    b.push(`<path class="spin" d="${shape("sunny", cx, cy, 112)}" fill="${p.primary}" opacity=".9"/>`);
++    b.push(`<clipPath id="ava"><path d="${shape(frame, cx, cy, 98)}"/></clipPath>`);
++    b.push(`<path d="${shape(frame, cx, cy, 102)}" fill="${p.surfaceContainer}"/>`);
++  }
+   if (avatar) {
+-    b.push(`<g class="fade"><image href="${avatar}" x="${cx - 100}" y="${cy - 100}" width="200" height="200" clip-path="url(#ava)" preserveAspectRatio="xMidYMid slice"/></g>`);
++    const rAva = isSquircle ? 94 : 100;
++    b.push(`<g class="fade"><image href="${avatar}" x="${cx - rAva}" y="${cy - rAva}" width="${rAva * 2}" height="${rAva * 2}" clip-path="url(#ava)" preserveAspectRatio="xMidYMid slice"/></g>`);
+   } else {
+-    b.push(`<path d="${shape(frame, cx, cy, 98)}" fill="${p.primaryContainer}"/>`);
++    b.push(`<path d="${shape(frame, cx, cy, isSquircle ? 92 : 98)}" fill="${p.primaryContainer}"/>`);
+     b.push(icon(i, "person", cx - 44, cy - 44, 88, p.onPrimaryContainer));
+   }
+   const x = 294;
+@@ -164,6 +205,28 @@ export function about(ctx: Ctx) {
+ // Stack
+ export function stack(ctx: Ctx) {
+   const { c, p, i } = ctx;
++  const isDark = p.surfaceContainer.toLowerCase() === "#262629" || p.surfaceContainer.toLowerCase() === "#18181b";
++  const defs =
++    `<defs>` +
++    `<linearGradient id="ic-codex" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="${isDark ? "#60A5FA" : "#2563EB"}"/><stop offset="100%" stop-color="${isDark ? "#A78BFA" : "#7C3AED"}"/></linearGradient>` +
++    `<linearGradient id="ic-agy" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="${isDark ? "#EA4335" : "#D93025"}"/><stop offset="35%" stop-color="${isDark ? "#FBBC05" : "#E37400"}"/><stop offset="68%" stop-color="${isDark ? "#34A853" : "#1E8E3E"}"/><stop offset="100%" stop-color="${isDark ? "#4285F4" : "#1A73E8"}"/></linearGradient>` +
++    `<linearGradient id="ic-python" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="${isDark ? "#4B8BBE" : "#2B5B84"}"/><stop offset="60%" stop-color="${isDark ? "#4B8BBE" : "#2B5B84"}"/><stop offset="100%" stop-color="${isDark ? "#FFD43B" : "#C98A00"}"/></linearGradient>` +
++    `<linearGradient id="ic-tauri" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="${isDark ? "#24C8DB" : "#0D94A8"}"/><stop offset="100%" stop-color="${isDark ? "#FFC131" : "#C97A00"}"/></linearGradient>` +
++    `</defs>`;
++  const toolColors: Record<string, string> = {
++    "brand:vscode": isDark ? "#2B9AF3" : "#0066B8",
++    "brand:codex": "url(#ic-codex)",
++    "brand:agy": "url(#ic-agy)",
++    "brand:rust": isDark ? "#F4663B" : "#C2410C",
++    "brand:python": "url(#ic-python)",
++    "brand:javascript": isDark ? "#F7DF1E" : "#D49B00",
++    "brand:flutter": isDark ? "#54C5F8" : "#0267C1",
++    "brand:electron": isDark ? "#7CE3F4" : "#0E7490",
++    "widgets": isDark ? "#FB923C" : "#C2410C",
++    "brand:tauri": "url(#ic-tauri)",
++    "bolt": isDark ? "#60A5FA" : "#1D4ED8",
++    "brand:git": isDark ? "#F05032" : "#D1381B",
++  };
+   let y = 86;
+   let d = 0.1;
+   const groups: string[] = [];
+@@ -172,19 +235,20 @@ export function stack(ctx: Ctx) {
+     let x = 28;
+     let cy = group.title ? y + 26 : y;
+     for (const item of group.items) {
+-      const [, w] = chip(i, p, 0, 0, item.label, { icon: item.icon });
++      const iconColor = toolColors[item.icon];
++      const [, w] = chip(i, p, 0, 0, item.label, { icon: item.icon, iconColor });
+       if (x + w > W - 28) {
+         x = 28;
+         cy += 44;
+       }
+-      groups.push(chip(i, p, x, cy, item.label, { icon: item.icon, delay: d })[0]);
++      groups.push(chip(i, p, x, cy, item.label, { icon: item.icon, iconColor, delay: d })[0]);
+       x += w + 8;
+       d += 0.05;
+     }
+     y = cy + 36 + 22;
+   }
+   const h = y + 6;
+-  const b = [`<rect width="${W}" height="${h}" rx="32" fill="${p.surfaceContainerLow}"/>`];
++  const b = [defs, `<rect width="${W}" height="${h}" rx="32" fill="${p.surfaceContainerLow}"/>`];
+   b.push(sectionTitle(28, 26, c.stack.title, "code", ctx));
+   b.push(...groups);
+   return svg(W, h, b.join(""), c.stack.title, c.motion);
+@@ -292,14 +356,13 @@ export function stats(ctx: Ctx) {
+     ["book_2", d.repos, s.repos, "sunny"],
+     ["group", d.followers, s.followers, "flower"],
+   ];
+-  tiles.forEach(([ic, value, label, sh], n) => {
++  tiles.forEach(([ic, value, label], n) => {
+     const tx = 28 + (n % 2) * 196;
+     const ty = 86 + Math.floor(n / 2) * 106;
+     b.push(`<g class="up" style="animation-delay:${(0.1 + n * 0.08).toFixed(2)}s">`);
+     b.push(`<rect x="${tx}" y="${ty}" width="184" height="96" rx="24" fill="${p.surfaceContainerHigh}"/>`);
+-    b.push(`<path d="${shape(sh, tx + 34, ty + 34, 18)}" fill="${p.primaryContainer}"/>`);
+-    b.push(icon(i, ic, tx + 24, ty + 24, 20, p.onPrimaryContainer));
+-    b.push(txt(tx + 62, ty + 46, String(value), 30, p.onSurface, { weight: 700 }));
++    b.push(icon(i, ic, tx + 20, ty + 22, 24, p.primary));
++    b.push(txt(tx + 54, ty + 45, String(value), 30, p.onSurface, { weight: 700 }));
+     b.push(txt(tx + 20, ty + 78, fit(label, 14, 152, 500), 14, p.onSurfaceVariant, { weight: 500 }));
+     b.push("</g>");
+   });
+@@ -429,7 +492,7 @@ function socialPiece({ c, p, i }: Ctx, item: Social, n: number): Piece {
+     const label = socialLabel(i, item);
+     const h = 48;
+     const w = 18 + 24 + 10 + textWidth(label, 16, 600) + 20;
+-    const rx = st.shape === "soft" ? 16 : 24;
++    const rx = st.shape === "squircle" ? 12 : st.shape === "soft" ? 16 : 24;
+     const body = pop(
+       `<rect x="1" y="1" width="${(w - 2).toFixed(1)}" height="${h - 2}" rx="${rx}" fill="${col.bg}"${stroke}/>` +
+         icon(i, item.icon, 18, 12, 24, col.fg) +
+@@ -496,14 +559,44 @@ export function buttons(ctx: Ctx) {
+ }
+ 
+ export function wave({ c, p }: Ctx) {
+-  const h = 28;
+-  const amp = 5;
+-  const length = 48;
+-  const pts: string[] = [];
+-  for (let x = 0; x <= W + length * 2; x += 4) pts.push(`${x} ${(h / 2 + amp * Math.sin((2 * Math.PI * x) / length)).toFixed(1)}`);
++  const h = 44;
++  const isMono = c.scheme === "monochrome" || c.seed.toUpperCase() === "#202020";
++  const isDark = p.surfaceContainer.toLowerCase() === "#262629" || p.surfaceContainer.toLowerCase() === "#18181b";
++  const c1 = isMono ? (isDark ? "#F4F4F5" : "#202020") : (isDark ? "#DA416E" : "#86184D");
++  const c2 = isMono ? (isDark ? "#A1A1AA" : "#686868") : "#86184D";
++  const c3 = isMono ? (isDark ? "#D4D4D8" : "#4A4A50") : (isDark ? "#90EDEA" : "#2A8E87");
++  const c4 = isMono ? (isDark ? "#71717A" : "#A1A1A1") : "#2A8E87";
++  const dotCol = isDark ? "#D4D4D8" : "#202020";
++  const defs =
++    `<defs>` +
++    `<radialGradient id="wg1" cx="38%" cy="50%" r="40%"><stop offset="0%" stop-color="${c1}" stop-opacity="${isMono ? (isDark ? ".09" : ".07") : (isDark ? ".26" : ".14")}"/><stop offset="100%" stop-color="${c1}" stop-opacity="0"/></radialGradient>` +
++    `<radialGradient id="wg2" cx="62%" cy="50%" r="40%"><stop offset="0%" stop-color="${c3}" stop-opacity="${isMono ? (isDark ? ".07" : ".06") : (isDark ? ".20" : ".14")}"/><stop offset="100%" stop-color="${c4}" stop-opacity="0"/></radialGradient>` +
++    `<linearGradient id="wline" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="${c1}" stop-opacity="0"/><stop offset="22%" stop-color="${c1}" stop-opacity="${isDark ? ".42" : ".36"}"/><stop offset="50%" stop-color="${c2}" stop-opacity="${isDark ? ".55" : ".48"}"/><stop offset="78%" stop-color="${c3}" stop-opacity="${isDark ? ".42" : ".36"}"/><stop offset="100%" stop-color="${c4}" stop-opacity="0"/></linearGradient>` +
++    `<pattern id="wdots" x="4" y="6" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="1.2" fill="${dotCol}" opacity="${isDark ? ".24" : ".18"}"/></pattern>` +
++    `<linearGradient id="wfade" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#fff" stop-opacity="0"/><stop offset="20%" stop-color="#fff" stop-opacity=".7"/><stop offset="50%" stop-color="#fff" stop-opacity="1"/><stop offset="80%" stop-color="#fff" stop-opacity=".7"/><stop offset="100%" stop-color="#fff" stop-opacity="0"/></linearGradient>` +
++    `<mask id="wmask"><rect width="${W}" height="${h}" fill="url(#wfade)"/></mask>` +
++    `</defs>`;
++  const accents: [number, number, string, number][] = [
++    [300, 14, c1, 0],
++    [412, 30, c3, 1.0],
++    [524, 14, c1, 2.0],
++    [620, 30, c3, 0.7],
++  ];
++  const dotsSvg = accents
++    .map(([dx, dy, col, del]) => {
++      const pulse = c.motion
++        ? `<animate attributeName="opacity" values=".30;.90;.30" dur="4.2s" begin="${del}s" repeatCount="indefinite"/>`
++        : "";
++      return `<circle cx="${dx}" cy="${dy}" r="1.9" fill="${col}" opacity=".70">${pulse}</circle>`;
++    })
++    .join("");
+   const body =
+-    `<clipPath id="w"><rect x="0" y="0" width="${W}" height="${h}"/></clipPath><g clip-path="url(#w)">` +
+-    `<path class="wave" d="M${pts.join(" L")}" fill="none" stroke="${p.primary}" stroke-width="5" stroke-linecap="round"/></g>`;
++    defs +
++    `<rect width="${W}" height="${h}" fill="url(#wg1)"/>` +
++    `<rect width="${W}" height="${h}" fill="url(#wg2)"/>` +
++    `<rect x="0" y="6" width="${W}" height="32" fill="url(#wdots)" mask="url(#wmask)"/>` +
++    `<line x1="24" y1="22" x2="${W - 24}" y2="22" stroke="url(#wline)" stroke-width="1.5" stroke-linecap="round"/>` +
++    dotsSvg;
+   return svg(W, h, body, "divider", c.motion);
+ }
+ 
+diff --git a/src/render/kit.ts b/src/render/kit.ts
+index 14df225..941e294 100644
+--- a/src/render/kit.ts
++++ b/src/render/kit.ts
+@@ -67,6 +67,16 @@ export const SHAPE_NAMES = Object.keys(SHAPE_PARAMS) as ShapeName[];
+ const STEPS = 180;
+ 
+ export function radii(kind: ShapeName) {
++  if (kind === "squircle") {
++    const exp = 4.6;
++    const out: number[] = [];
++    for (let i = 0; i < STEPS; i++) {
++      const t = (2 * Math.PI * i) / STEPS;
++      const denom = Math.abs(Math.cos(t)) ** exp + Math.abs(Math.sin(t)) ** exp;
++      out.push(denom ** (-1 / exp));
++    }
++    return out;
++  }
+   const [n, a, sharp] = SHAPE_PARAMS[kind] ?? SHAPE_PARAMS.cookie;
+   const out: number[] = [];
+   for (let i = 0; i < STEPS; i++) {
+@@ -162,7 +172,7 @@ export function svg(w: number, h: number, body: string, title: string, motion =
+ 
+ export function chip(
+   icons: Icons, p: Palette, x: number, y: number, label: string,
+-  o: { icon?: string; delay?: number; h?: number; size?: number; style?: "tonal" | "outlined" } = {},
++  o: { icon?: string; iconColor?: string; delay?: number; h?: number; size?: number; style?: "tonal" | "outlined" } = {},
+ ): [string, number] {
+   const h = o.h ?? 36;
+   const size = o.size ?? 15;
+@@ -180,7 +190,8 @@ export function chip(
+     fg = p.onSurfaceVariant;
+   }
+   let body = bg;
+-  if (o.icon) body += icon(icons, o.icon, x + pad, y + (h - 18) / 2, 18, p.primary);
++  const iconFill = o.iconColor ?? (o.style === "tonal" ? fg : p.primary);
++  if (o.icon) body += icon(icons, o.icon, x + pad, y + (h - 18) / 2, 18, iconFill);
+   body += txt(x + pad + iw + gap, y + h / 2 + size * 0.36, label, size, fg, { weight: 500 });
+   return [pop(body, o.delay ?? 0), w];
+ }
+diff --git a/src/render/palette.ts b/src/render/palette.ts
+index 7c3da64..a85cec1 100644
+--- a/src/render/palette.ts
++++ b/src/render/palette.ts
+@@ -29,7 +29,153 @@ const ROLES = [
+   "inversePrimary", "scrim", "shadow",
+ ] as const;
+ 
++const CELESTIS_DARK: Palette = {
++  primary: "#DA416E",
++  onPrimary: "#FFFFFF",
++  primaryContainer: "#86184D",
++  onPrimaryContainer: "#F7F7F6",
++  secondary: "#2A8E87",
++  onSecondary: "#F7F7F6",
++  secondaryContainer: "#1B4D4A",
++  onSecondaryContainer: "#90EDEA",
++  tertiary: "#90EDEA",
++  onTertiary: "#262629",
++  tertiaryContainer: "#916969",
++  onTertiaryContainer: "#F7F7F6",
++  error: "#DA416E",
++  onError: "#FFFFFF",
++  errorContainer: "#86184D",
++  onErrorContainer: "#EDD1C0",
++  surface: "#262629",
++  surfaceDim: "#1D1D20",
++  surfaceBright: "#343236",
++  surfaceContainerLowest: "#1B1B1E",
++  surfaceContainerLow: "#262629",
++  surfaceContainer: "#262629",
++  surfaceContainerHigh: "#322E33",
++  surfaceContainerHighest: "#3F393D",
++  onSurface: "#F7F7F6",
++  onSurfaceVariant: "#DCE3E0",
++  outline: "#916969",
++  outlineVariant: "#4A4448",
++  inverseSurface: "#F7F7F6",
++  inverseOnSurface: "#262629",
++  inversePrimary: "#B41E6D",
++  scrim: "#000000",
++  shadow: "#000000",
++};
++
++const CELESTIS_LIGHT: Palette = {
++  primary: "#B41E6D",
++  onPrimary: "#F7F7F6",
++  primaryContainer: "#F4D1DC",
++  onPrimaryContainer: "#86184D",
++  secondary: "#2A8E87",
++  onSecondary: "#F7F7F6",
++  secondaryContainer: "#90EDEA",
++  onSecondaryContainer: "#262629",
++  tertiary: "#2A8E87",
++  onTertiary: "#F7F7F6",
++  tertiaryContainer: "#EDD1C0",
++  onTertiaryContainer: "#262629",
++  error: "#B41E6D",
++  onError: "#F7F7F6",
++  errorContainer: "#F4D1DC",
++  onErrorContainer: "#86184D",
++  surface: "#F7F7F6",
++  surfaceDim: "#CFD8D5",
++  surfaceBright: "#F7F7F6",
++  surfaceContainerLowest: "#FFFFFF",
++  surfaceContainerLow: "#F7F7F6",
++  surfaceContainer: "#F7F7F6",
++  surfaceContainerHigh: "#E6ECEA",
++  surfaceContainerHighest: "#CFD8D5",
++  onSurface: "#262629",
++  onSurfaceVariant: "#3C383B",
++  outline: "#916969",
++  outlineVariant: "#CFD8D5",
++  inverseSurface: "#262629",
++  inverseOnSurface: "#F7F7F6",
++  inversePrimary: "#90EDEA",
++  scrim: "#000000",
++  shadow: "#000000",
++};
++
++const INK_DARK: Palette = {
++  primary: "#DA416E",
++  onPrimary: "#FFFFFF",
++  primaryContainer: "#86184D",
++  onPrimaryContainer: "#F4F4F5",
++  secondary: "#D4D4D8",
++  onSecondary: "#18181B",
++  secondaryContainer: "#2A2A31",
++  onSecondaryContainer: "#F4F4F5",
++  tertiary: "#90EDEA",
++  onTertiary: "#18181B",
++  tertiaryContainer: "#86184D",
++  onTertiaryContainer: "#F4F4F5",
++  error: "#DA416E",
++  onError: "#FFFFFF",
++  errorContainer: "#86184D",
++  onErrorContainer: "#F4F4F5",
++  surface: "#18181B",
++  surfaceDim: "#121215",
++  surfaceBright: "#27272C",
++  surfaceContainerLowest: "#121215",
++  surfaceContainerLow: "#18181B",
++  surfaceContainer: "#18181B",
++  surfaceContainerHigh: "#232328",
++  surfaceContainerHighest: "#303037",
++  onSurface: "#F4F4F5",
++  onSurfaceVariant: "#C4C4CC",
++  outline: "#71717A",
++  outlineVariant: "#383840",
++  inverseSurface: "#F4F4F5",
++  inverseOnSurface: "#18181B",
++  inversePrimary: "#86184D",
++  scrim: "#000000",
++  shadow: "#000000",
++};
++
++const INK_LIGHT: Palette = {
++  primary: "#86184D",
++  onPrimary: "#FDFDFD",
++  primaryContainer: "#ECD2DE",
++  onPrimaryContainer: "#86184D",
++  secondary: "#34343A",
++  onSecondary: "#FDFDFD",
++  secondaryContainer: "#E2E2DF",
++  onSecondaryContainer: "#18181B",
++  tertiary: "#2A8E87",
++  onTertiary: "#FDFDFD",
++  tertiaryContainer: "#E2E2DF",
++  onTertiaryContainer: "#18181B",
++  error: "#86184D",
++  onError: "#FDFDFD",
++  errorContainer: "#ECD2DE",
++  onErrorContainer: "#86184D",
++  surface: "#F5F5F4",
++  surfaceDim: "#DCDCD9",
++  surfaceBright: "#FDFDFD",
++  surfaceContainerLowest: "#FFFFFF",
++  surfaceContainerLow: "#F5F5F4",
++  surfaceContainer: "#F5F5F4",
++  surfaceContainerHigh: "#E8E8E5",
++  surfaceContainerHighest: "#D8D8D4",
++  onSurface: "#18181B",
++  onSurfaceVariant: "#34343A",
++  outline: "#686868",
++  outlineVariant: "#CCCCCA",
++  inverseSurface: "#18181B",
++  inverseOnSurface: "#FDFDFD",
++  inversePrimary: "#DA416E",
++  scrim: "#000000",
++  shadow: "#000000",
++};
++
+ export function palette(seed: string, scheme: SchemeName, dark: boolean): Palette {
++  if (seed.toUpperCase() === "#202020" || scheme === "monochrome") return dark ? { ...INK_DARK } : { ...INK_LIGHT };
++  if (seed.toUpperCase() === "#DA416E") return dark ? { ...CELESTIS_DARK } : { ...CELESTIS_LIGHT };
+   const Scheme = SCHEMES[scheme] ?? SchemeTonalSpot;
+   const s = new Scheme(Hct.fromInt(argbFromHex(seed)), dark, 0) as unknown as Record<string, number>;
+   const out: Palette = {};
+diff --git a/src/render/types.ts b/src/render/types.ts
+index 119bec7..e9913c3 100644
+--- a/src/render/types.ts
++++ b/src/render/types.ts
+@@ -1,5 +1,5 @@
+ export type BlockId = "hero" | "about" | "stack" | "projects" | "stats" | "streak" | "socials" | "wave" | "buttons";
+-export type ShapeName = "cookie" | "cookie12" | "clover" | "sunny" | "flower" | "pill" | "soft" | "gem";
++export type ShapeName = "cookie" | "cookie12" | "clover" | "sunny" | "flower" | "pill" | "soft" | "gem" | "squircle";
+ export type SchemeName = "tonalSpot" | "vibrant" | "expressive" | "fidelity" | "monochrome";
+ export type Lang = "en" | "ru";
+ 
