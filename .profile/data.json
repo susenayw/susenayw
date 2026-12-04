@@ -1,5 +1,5 @@
 {
- "key": "ac96318d",
+ "key": "e141644e",
  "stars": 0,
  "contributions": 233,
  "repos": 37,
@@ -133,9 +133,13 @@
    {
     "c": 0,
     "day": 3,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 4,
     "today": true
    },
-   null,
    null
   ]
  ],
