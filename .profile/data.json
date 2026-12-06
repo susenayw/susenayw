@@ -1,9 +1,9 @@
 {
- "key": "15ec970f",
+ "key": "4e26b56e",
  "stars": 0,
  "contributions": 233,
  "repos": 37,
- "followers": 5,
+ "followers": 6,
  "languages": [
   [
    "Jupyter Notebook",
@@ -35,43 +35,6 @@
   ]
  ],
  "days": [
-  [
-   {
-    "c": 0,
-    "day": 15,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 16,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 17,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 18,
-    "today": false
-   },
-   {
-    "c": 6,
-    "day": 19,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 20,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 21,
-    "today": false
-   }
-  ],
   [
    {
     "c": 0,
@@ -143,13 +106,26 @@
    {
     "c": 0,
     "day": 5,
-    "today": true
+    "today": false
    }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 6,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
   ]
  ],
  "streak": {
   "current": 0,
-  "longest": 4
+  "longest": 3
  },
  "pins": [],
  "all": [
