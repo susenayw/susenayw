@@ -1,10 +1,14 @@
 {
- "key": "1770cbde",
+ "key": "3afa45f5",
  "stars": 0,
- "contributions": 198,
+ "contributions": 203,
  "repos": 38,
  "followers": 6,
  "languages": [
+  [
+   "Rust",
+   448242
+  ],
   [
    "Jupyter Notebook",
    430090
@@ -14,12 +18,8 @@
    405252
   ],
   [
-   "Rust",
-   250001
-  ],
-  [
    "HTML",
-   234676
+   234759
   ],
   [
    "Python",
@@ -31,47 +31,10 @@
   ],
   [
    "JavaScript",
-   137153
+   126736
   ]
  ],
  "days": [
-  [
-   {
-    "c": 0,
-    "day": 22,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 23,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 24,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 25,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 26,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 27,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 28,
-    "today": false
-   }
-  ],
   [
    {
     "c": 3,
@@ -143,12 +106,25 @@
    {
     "c": 2,
     "day": 12,
-    "today": true
+    "today": false
    }
+  ],
+  [
+   {
+    "c": 5,
+    "day": 13,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 2,
   "longest": 3
  },
  "pins": [],
@@ -159,7 +135,7 @@
    "text": "",
    "fork": false,
    "stars": 0,
-   "language": "TypeScript",
+   "language": "Rust",
    "topics": []
   },
   {
