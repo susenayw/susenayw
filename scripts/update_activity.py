@@ -146,7 +146,7 @@ def build_activity_svg(stats: dict, theme: str, font_style: str) -> str:
     for c, wd in enumerate(weekdays):
         cx = 408 + c * 62 + 27
         cal_svg.append(
-            f'  <text x="{cx}" y="144" text-anchor="middle" fill="{t["ink3"]}" '
+            f'  <text x="{cx}" y="112" text-anchor="middle" fill="{t["ink3"]}" '
             f'font-family="{FONT_MONO}" font-size="11" font-weight="500">{wd}</text>'
         )
 
@@ -156,7 +156,7 @@ def build_activity_svg(stats: dict, theme: str, font_style: str) -> str:
         day, lvl = item
         r, c = divmod(idx, 7)
         x = 408 + c * 62
-        y = 154 + r * 36
+        y = 122 + r * 36
         fill = t[f"cal{lvl}"]
         stroke = t["accent"] if lvl == 2 else (t["ink"] if lvl == 3 else t["hairline"])
         txt_col = t["cal3_text"] if lvl == 3 else (t["ink"] if lvl > 0 else t["ink3"])
@@ -166,7 +166,7 @@ def build_activity_svg(stats: dict, theme: str, font_style: str) -> str:
             f'font-family="{FONT_MONO}" font-size="11.5" font-weight="500">{day}</text>'
         )
 
-    w, h = 900, 290
+    w, h = 900, 260
     cal_block = "\n".join(cal_svg)
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" fill="none">
 {font_style}
@@ -178,19 +178,18 @@ def build_activity_svg(stats: dict, theme: str, font_style: str) -> str:
   </defs>
   <rect width="{w}" height="{h}" rx="18" fill="url(#{tid})" />
   <rect x="0.5" y="0.5" width="{w-1}" height="{h-1}" rx="17.5" stroke="{t['hairline']}" />
-  <text x="44" y="64" fill="{t['ink']}" font-family="{FONT_SANS}" font-size="26" font-weight="800" letter-spacing="-0.5">ACTIVITY</text>
-  <text x="44" y="90" fill="{t['ink2']}" font-family="{FONT_SANS}" font-size="13.5" font-weight="400">What I&apos;m listening to, up to, and shipping lately.</text>
+  <text x="44" y="60" fill="{t['ink']}" font-family="{FONT_SANS}" font-size="26" font-weight="800" letter-spacing="-0.5">ACTIVITY</text>
 
-  <rect x="44" y="114" width="320" height="150" rx="16" fill="{t['surface']}" stroke="{t['hairline']}" />
-  <text x="64" y="152" fill="{t['ink2']}" font-family="{FONT_SANS}" font-size="13.5" font-weight="400">Contributions this year</text>
-  <text x="344" y="154" text-anchor="end" fill="{t['ink']}" font-family="{FONT_SANS}" font-size="24" font-weight="700">{stats['contributions']}</text>
-  <text x="64" y="196" fill="{t['ink2']}" font-family="{FONT_SANS}" font-size="13.5" font-weight="400">Public repos</text>
-  <text x="344" y="198" text-anchor="end" fill="{t['ink']}" font-family="{FONT_SANS}" font-size="24" font-weight="700">{stats['public_repos']}</text>
-  <text x="64" y="240" fill="{t['ink2']}" font-family="{FONT_SANS}" font-size="13.5" font-weight="400">Followers</text>
-  <text x="344" y="242" text-anchor="end" fill="{t['ink']}" font-family="{FONT_SANS}" font-size="24" font-weight="700">{stats['followers']}</text>
+  <rect x="44" y="82" width="320" height="150" rx="16" fill="{t['surface']}" stroke="{t['hairline']}" />
+  <text x="64" y="120" fill="{t['ink2']}" font-family="{FONT_SANS}" font-size="13.5" font-weight="400">Contributions this year</text>
+  <text x="344" y="122" text-anchor="end" fill="{t['ink']}" font-family="{FONT_SANS}" font-size="24" font-weight="700">{stats['contributions']}</text>
+  <text x="64" y="164" fill="{t['ink2']}" font-family="{FONT_SANS}" font-size="13.5" font-weight="400">Public repos</text>
+  <text x="344" y="166" text-anchor="end" fill="{t['ink']}" font-family="{FONT_SANS}" font-size="24" font-weight="700">{stats['public_repos']}</text>
+  <text x="64" y="208" fill="{t['ink2']}" font-family="{FONT_SANS}" font-size="13.5" font-weight="400">Followers</text>
+  <text x="344" y="210" text-anchor="end" fill="{t['ink']}" font-family="{FONT_SANS}" font-size="24" font-weight="700">{stats['followers']}</text>
 
-  <rect x="388" y="114" width="468" height="150" rx="16" fill="{t['surface']}" stroke="{t['hairline']}" />
-  <text x="408" y="128" fill="{t['ink3']}" font-family="{FONT_MONO}" font-size="11" font-weight="700">LAST 21 DAYS</text>
+  <rect x="388" y="82" width="468" height="150" rx="16" fill="{t['surface']}" stroke="{t['hairline']}" />
+  <text x="408" y="96" fill="{t['ink3']}" font-family="{FONT_MONO}" font-size="11" font-weight="700">LAST 21 DAYS</text>
 {cal_block}
 </svg>
 """
