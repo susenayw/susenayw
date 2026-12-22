@@ -21,8 +21,7 @@
   <g clip-path="url(#hcClip_2_light)">
     <rect width="180" height="56" fill="#ebecef" />
   </g>
-  <line x1="0" y1="0.5" x2="180" y2="0.5" stroke="#dcdce0" />
   <line x1="0.5" y1="14" x2="0.5" y2="42" stroke="#dcdce0" />
-  <path d="M 0 55.5 H 180" stroke="#dcdce0" />
+  <path d="M 0 0.5 H 180 M 0 55.5 H 180" stroke="#dcdce0" />
   <g transform="translate(82.2,20.2) scale(0.6458)"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" fill="#141416"/></g>
 </svg>

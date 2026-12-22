@@ -15,15 +15,14 @@
   </style>
   <defs>
     <clipPath id="hcClip_0_light">
-      <path d="M 0 0 H 180 V 56 H 18 Q 0 56 0 38 Z" />
+      <path d="M 6 0 H 180 V 56 H 18 Q 0 56 0 38 V 6 Q 0 0 6 0 Z" />
     </clipPath>
   </defs>
   <g clip-path="url(#hcClip_0_light)">
     <rect width="180" height="56" fill="#ebecef" />
   </g>
-  <line x1="0" y1="0.5" x2="180" y2="0.5" stroke="#dcdce0" />
 
-  <path d="M 0.5 0 V 38 Q 0.5 55.5 18 55.5 H 180" stroke="#dcdce0" />
+  <path d="M 180 0.5 H 6 Q 0.5 0.5 0.5 6 V 38 Q 0.5 55.5 18 55.5 H 180" stroke="#dcdce0" />
   <g transform="translate(59.2,20.2) scale(0.6458)"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z" fill="#EA4335"/></g>
   <text x="82.8" y="32.5" fill="#44444a" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, monospace" font-size="12" font-weight="500">Email</text>
 </svg>

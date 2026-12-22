@@ -15,15 +15,14 @@
   </style>
   <defs>
     <clipPath id="hcClip_4_light">
-      <path d="M 0 0 H 180 V 38 Q 180 56 162 56 H 0 Z" />
+      <path d="M 0 0 H 174 Q 180 0 180 6 V 38 Q 180 56 162 56 H 0 Z" />
     </clipPath>
   </defs>
   <g clip-path="url(#hcClip_4_light)">
     <rect width="180" height="56" fill="#ebecef" />
   </g>
-  <line x1="0" y1="0.5" x2="180" y2="0.5" stroke="#dcdce0" />
   <line x1="0.5" y1="14" x2="0.5" y2="42" stroke="#dcdce0" />
-  <path d="M 0 55.5 H 162 Q 179.5 55.5 179.5 38 V 0" stroke="#dcdce0" />
+  <path d="M 0 0.5 H 174 Q 179.5 0.5 179.5 6 V 38 Q 179.5 55.5 162 55.5 H 0" stroke="#dcdce0" />
   <g transform="translate(51.7,20.2) scale(0.6458)"><path d="M12 1.5A10.5 10.5 0 1 0 22.5 12 10.5 10.5 0 0 0 12 1.5Zm4.82 15.15a.66.66 0 0 1-.9.22c-2.48-1.52-5.6-1.86-9.27-1.02a.66.66 0 1 1-.29-1.28c4.02-.92 7.47-.52 10.24 1.17a.66.66 0 0 1 .22.91Zm1.28-2.86a.82.82 0 0 1-1.13.27c-2.84-1.74-7.17-2.25-10.52-1.23a.82.82 0 1 1-.48-1.57c3.83-1.16 8.6-.6 11.86 1.4a.82.82 0 0 1 .27 1.13Zm.11-2.98c-3.4-2.02-9.02-2.21-12.27-1.22a.99.99 0 1 1-.57-1.89c3.73-1.13 9.93-.91 13.85 1.41a.99.99 0 0 1-1.01 1.7Z" fill="#1DB954"/></g>
   <text x="75.2" y="32.5" fill="#44444a" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, monospace" font-size="12" font-weight="500">Spotify</text>
 </svg>
