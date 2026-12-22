@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="396" viewBox="0 0 900 396" fill="none">
+  <rect width="900" height="396" rx="18" fill="#f4f4f6" />
+  <defs>
+    <pattern id="dots_toolbox_light" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="1.15" fill="#d8d8de" />
+    </pattern>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#dots_toolbox_light)" />
+  <rect x="0.5" y="0.5" width="899" height="395" rx="17.5" stroke="#dcdce0" />
+  <text x="44" y="64" fill="#141416" font-family="'SUSE', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="28" font-weight="800" letter-spacing="-0.5">MY TOOLBOX</text>
+  <text x="44" y="90" fill="#44444a" font-family="'SUSE', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5">Editors, languages, and frameworks I reach for every day.</text>
+
+  <rect x="44" y="114" width="212" height="254" rx="16" fill="#ebecef" stroke="#dcdce0" />
+  <circle cx="66" cy="144" r="3" fill="#e11d48" />
+  <text x="77" y="148" fill="#6e6e77" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" letter-spacing="1">EDITORS &amp; AI</text>
+  <rect x="60" y="174" width="180" height="36" rx="9" fill="#f4f4f6" stroke="#dcdce0" />
+  <text x="74" y="197" fill="#44444a" font-family="'SUSE', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600">VS Code</text>
+  <rect x="60" y="220" width="180" height="36" rx="9" fill="#f4f4f6" stroke="#dcdce0" />
+  <text x="74" y="243" fill="#44444a" font-family="'SUSE', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600">Codex</text>
+  <rect x="60" y="266" width="180" height="36" rx="9" fill="#f4f4f6" stroke="#dcdce0" />
+  <text x="74" y="289" fill="#44444a" font-family="'SUSE', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600">AGY</text>
+
+  <rect x="272" y="114" width="212" height="254" rx="16" fill="#ebecef" stroke="#dcdce0" />
+  <circle cx="294" cy="144" r="3" fill="#f472b6" />
+  <text x="305" y="148" fill="#6e6e77" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" letter-spacing="1">LANGUAGES</text>
+  <rect x="288" y="174" width="180" height="36" rx="9" fill="#f4f4f6" stroke="#dcdce0" />
+  <text x="302" y="197" fill="#44444a" font-family="'SUSE', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600">Rust</text>
+  <rect x="288" y="220" width="180" height="36" rx="9" fill="#f4f4f6" stroke="#dcdce0" />
+  <text x="302" y="243" fill="#44444a" font-family="'SUSE', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600">Python</text>
+  <rect x="288" y="266" width="180" height="36" rx="9" fill="#f4f4f6" stroke="#dcdce0" />
+  <text x="302" y="289" fill="#44444a" font-family="'SUSE', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600">JavaScript</text>
+
+  <rect x="500" y="114" width="356" height="254" rx="16" fill="#ebecef" stroke="#dcdce0" />
+  <circle cx="522" cy="144" r="3" fill="#141416" />
+  <text x="533" y="148" fill="#6e6e77" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" letter-spacing="1">FRAMEWORKS &amp; TOOLS</text>
+  <rect x="516" y="174" width="158" height="36" rx="9" fill="#f4f4f6" stroke="#dcdce0" />
+  <text x="530" y="197" fill="#44444a" font-family="'SUSE', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600">Leptos</text>
+  <rect x="516" y="220" width="158" height="36" rx="9" fill="#f4f4f6" stroke="#dcdce0" />
+  <text x="530" y="243" fill="#44444a" font-family="'SUSE', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600">Flutter</text>
+  <rect x="516" y="266" width="158" height="36" rx="9" fill="#f4f4f6" stroke="#dcdce0" />
+  <text x="530" y="289" fill="#44444a" font-family="'SUSE', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600">Electron</text>
+  <rect x="516" y="312" width="158" height="36" rx="9" fill="#f4f4f6" stroke="#dcdce0" />
+  <text x="530" y="335" fill="#44444a" font-family="'SUSE', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600">egui / eframe</text>
+  <rect x="682" y="174" width="158" height="36" rx="9" fill="#f4f4f6" stroke="#dcdce0" />
+  <text x="696" y="197" fill="#44444a" font-family="'SUSE', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600">Tauri</text>
+  <rect x="682" y="220" width="158" height="36" rx="9" fill="#f4f4f6" stroke="#dcdce0" />
+  <text x="696" y="243" fill="#44444a" font-family="'SUSE', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600">GPUI</text>
+  <rect x="682" y="266" width="158" height="36" rx="9" fill="#f4f4f6" stroke="#dcdce0" />
+  <text x="696" y="289" fill="#44444a" font-family="'SUSE', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600">Git</text>
+</svg>

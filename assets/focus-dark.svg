@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="268" viewBox="0 0 900 268" fill="none">
+  <rect width="900" height="268" rx="18" fill="#0c0c0e" />
+  <defs>
+    <pattern id="dots_focus_dark" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="1.15" fill="#26262d" />
+    </pattern>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#dots_focus_dark)" />
+  <rect x="0.5" y="0.5" width="899" height="267" rx="17.5" stroke="#26262c" />
+  <text x="44" y="64" fill="#f2f2f5" font-family="'SUSE', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="28" font-weight="800" letter-spacing="-0.5">WHAT I FOCUS ON</text>
+  <text x="44" y="90" fill="#b4b4be" font-family="'SUSE', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5">Three areas I keep returning to across product scoping, UX craft, and systems performance.</text>
+  <rect x="44" y="112" width="260" height="128" rx="16" fill="#141418" stroke="#26262c" />
+  <text x="64" y="142" fill="#f2f2f5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700">01</text>
+  <text x="64" y="170" fill="#f2f2f5" font-family="'SUSE', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="700">Product &amp; Delivery</text>
+  <text x="64" y="196" fill="#b4b4be" font-family="'SUSE', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13">Scoping requirements, priorities</text>
+  <text x="64" y="214" fill="#b4b4be" font-family="'SUSE', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13">&amp; clear paths to release.</text>  <rect x="320" y="112" width="260" height="128" rx="16" fill="#141418" stroke="#26262c" />
+  <text x="340" y="142" fill="#f43f5e" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700">02</text>
+  <text x="340" y="170" fill="#f2f2f5" font-family="'SUSE', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="700">Desktop &amp; Mobile UX</text>
+  <text x="340" y="196" fill="#b4b4be" font-family="'SUSE', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13">Typography, shortcuts &amp;</text>
+  <text x="340" y="214" fill="#b4b4be" font-family="'SUSE', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13">clean layouts.</text>  <rect x="596" y="112" width="260" height="128" rx="16" fill="#141418" stroke="#26262c" />
+  <text x="616" y="142" fill="#f472b6" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700">03</text>
+  <text x="616" y="170" fill="#f2f2f5" font-family="'SUSE', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="700">Systems &amp; Performance</text>
+  <text x="616" y="196" fill="#b4b4be" font-family="'SUSE', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13">Memory, GPU &amp; hardware</text>
+  <text x="616" y="214" fill="#b4b4be" font-family="'SUSE', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13">decoding.</text>
+</svg>
