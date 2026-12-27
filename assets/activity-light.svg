@@ -25,9 +25,9 @@
 
   <rect x="44" y="82" width="320" height="150" rx="16" fill="#ebecef" stroke="#dcdce0" />
   <text x="64" y="120" fill="#44444a" font-family="'SUSE', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="400">Contributions this year</text>
-  <text x="344" y="122" text-anchor="end" fill="#141416" font-family="'SUSE', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="24" font-weight="700">93</text>
+  <text x="344" y="122" text-anchor="end" fill="#141416" font-family="'SUSE', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="24" font-weight="700">78</text>
   <text x="64" y="164" fill="#44444a" font-family="'SUSE', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="400">Public repos</text>
-  <text x="344" y="166" text-anchor="end" fill="#141416" font-family="'SUSE', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="24" font-weight="700">14</text>
+  <text x="344" y="166" text-anchor="end" fill="#141416" font-family="'SUSE', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="24" font-weight="700">5</text>
   <text x="64" y="208" fill="#44444a" font-family="'SUSE', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="400">Followers</text>
   <text x="344" y="210" text-anchor="end" fill="#141416" font-family="'SUSE', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="24" font-weight="700">5</text>
 
@@ -40,9 +40,9 @@
   <text x="683" y="112" text-anchor="middle" fill="#6e6e77" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, monospace" font-size="11" font-weight="500">T</text>
   <text x="745" y="112" text-anchor="middle" fill="#6e6e77" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, monospace" font-size="11" font-weight="500">F</text>
   <text x="807" y="112" text-anchor="middle" fill="#6e6e77" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, monospace" font-size="11" font-weight="500">S</text>
-  <rect x="408" y="122" width="54" height="28" rx="6" fill="#f472b6" stroke="#e11d48" />
-  <text x="435" y="140" text-anchor="middle" fill="#141416" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, monospace" font-size="11.5" font-weight="500">13</text>
-  <rect x="470" y="122" width="54" height="28" rx="6" fill="#fce7f3" stroke="#dcdce0" />
+  <rect x="408" y="122" width="54" height="28" rx="6" fill="#141416" stroke="#141416" />
+  <text x="435" y="140" text-anchor="middle" fill="#ffffff" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, monospace" font-size="11.5" font-weight="500">13</text>
+  <rect x="470" y="122" width="54" height="28" rx="6" fill="#f472b6" stroke="#e11d48" />
   <text x="497" y="140" text-anchor="middle" fill="#141416" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, monospace" font-size="11.5" font-weight="500">14</text>
   <rect x="532" y="122" width="54" height="28" rx="6" fill="#fce7f3" stroke="#dcdce0" />
   <text x="559" y="140" text-anchor="middle" fill="#141416" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, monospace" font-size="11.5" font-weight="500">15</text>
@@ -66,7 +66,7 @@
   <text x="683" y="176" text-anchor="middle" fill="#6e6e77" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, monospace" font-size="11.5" font-weight="500">24</text>
   <rect x="718" y="158" width="54" height="28" rx="6" fill="#ebecef" stroke="#dcdce0" />
   <text x="745" y="176" text-anchor="middle" fill="#6e6e77" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, monospace" font-size="11.5" font-weight="500">25</text>
-  <rect x="780" y="158" width="54" height="28" rx="6" fill="#fce7f3" stroke="#dcdce0" />
+  <rect x="780" y="158" width="54" height="28" rx="6" fill="#f472b6" stroke="#e11d48" />
   <text x="807" y="176" text-anchor="middle" fill="#141416" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, monospace" font-size="11.5" font-weight="500">26</text>
   <rect x="408" y="194" width="54" height="28" rx="6" fill="#fce7f3" stroke="#dcdce0" />
   <text x="435" y="212" text-anchor="middle" fill="#141416" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, monospace" font-size="11.5" font-weight="500">27</text>
