@@ -72,4 +72,6 @@
   <text x="435" y="212" text-anchor="middle" fill="#141416" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, monospace" font-size="11.5" font-weight="500">27</text>
   <rect x="470" y="194" width="54" height="28" rx="6" fill="#f472b6" stroke="#e11d48" />
   <text x="497" y="212" text-anchor="middle" fill="#141416" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, monospace" font-size="11.5" font-weight="500">28</text>
+  <rect x="532" y="194" width="54" height="28" rx="6" fill="#ebecef" stroke="#dcdce0" />
+  <text x="559" y="212" text-anchor="middle" fill="#6e6e77" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, monospace" font-size="11.5" font-weight="500">29</text>
 </svg>
